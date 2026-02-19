@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "overview": "Tổng quan",
+    "habits": "Thói quen",
+    "settings": "Cài đặt"
+  },
+  "dashboard": {
+    "title": "Bảng điều khiển",
+    "subtitle": "Theo dõi tiến trình và duy trì sự ổn định",
+    "activeHabits": "Thói quen đang hoạt động",
+    "doneToday": "Hoàn thành hôm nay",
+    "onStreak": "Đang streak",
+    "todaysRate": "Tỉ lệ hôm nay",
+    "todaysHabits": "Thói quen hôm nay",
+    "viewGrid": "Xem bảng",
+    "flaggedAlert": "{count} thói quen bị đánh dấu hôm nay",
+    "flaggedAlertDesc": "Kiểm tra bảng để xem chi tiết và ghi chú"
+  },
+  "habits": {
+    "title": "Thói quen",
+    "subtitle": "Theo dõi thói quen hàng ngày trên bảng tháng",
+    "addHabit": "Thêm thói quen",
+    "done": "Hoàn thành",
+    "flagged": "Đánh dấu",
+    "empty": "Chưa làm",
+    "pending": "Chưa xong",
+    "rightClickNote": "Nhấn chuột phải để thêm ghi chú",
+    "day": "Ngày",
+    "all": "Tất cả",
+    "status": "Trạng thái"
+  },
+  "form": {
+    "newHabit": "Thói quen mới",
+    "editHabit": "Sửa thói quen",
+    "titleLabel": "Tiêu đề",
+    "titlePlaceholder": "VD: Thiền, Tập thể dục...",
+    "titleRequired": "Tiêu đề là bắt buộc",
+    "noteLabel": "Ghi chú (tùy chọn)",
+    "notePlaceholder": "Chi tiết về thói quen này...",
+    "colorLabel": "Màu sắc",
+    "iconLabel": "Biểu tượng",
+    "cancel": "Hủy",
+    "create": "Tạo thói quen",
+    "save": "Lưu thay đổi"
+  },
+  "delete": {
+    "title": "Xóa thói quen",
+    "description": "Bạn có chắc muốn xóa \"{title}\"? Thói quen sẽ được lưu trữ và giữ lại lịch sử.",
+    "cancel": "Hủy",
+    "confirm": "Xóa"
+  },
+  "note": {
+    "title": "Thêm ghi chú",
+    "label": "Ghi chú",
+    "placeholder": "Tại sao đánh dấu? Chi tiết...",
+    "cancel": "Hủy",
+    "save": "Lưu ghi chú"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "subtitle": "Quản lý tài khoản và tùy chọn",
+    "profile": "Hồ sơ",
+    "profileDesc": "Thông tin tài khoản của bạn",
+    "displayName": "Tên hiển thị",
+    "email": "Email",
+    "saveChanges": "Lưu thay đổi",
+    "notifications": "Thông báo",
+    "notificationsDesc": "Cấu hình nhắc nhở",
+    "dailyReminders": "Nhắc nhở hàng ngày",
+    "dailyRemindersDesc": "Được nhắc nhở hoàn thành thói quen",
+    "streakAlerts": "Cảnh báo streak",
+    "streakAlertsDesc": "Được thông báo khi streak sắp bị mất",
+    "appearance": "Giao diện",
+    "appearanceDesc": "Tùy chỉnh giao diện",
+    "compactMode": "Chế độ thu gọn",
+    "compactModeDesc": "Giảm khoảng cách trong danh sách",
+    "language": "Ngôn ngữ",
+    "languageDesc": "Chọn ngôn ngữ ưa thích",
+    "security": "Bảo mật",
+    "securityDesc": "Cài đặt bảo mật tài khoản",
+    "changePassword": "Đổi mật khẩu",
+    "deleteAccount": "Xóa tài khoản"
+  },
+  "auth": {
+    "signIn": "Đăng nhập",
+    "signUp": "Đăng ký",
+    "subtitle": "Theo dõi thói quen, xây dựng chuỗi, đạt mục tiêu",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Mật khẩu",
+    "passwordPlaceholder": "Tối thiểu 6 ký tự",
+    "displayName": "Tên hiển thị",
+    "displayNamePlaceholder": "Tên của bạn",
+    "orContinueWith": "hoặc tiếp tục với",
+    "haveAccount": "Đã có tài khoản? Đăng nhập",
+    "noAccount": "Chưa có tài khoản? Đăng ký",
+    "unknownError": "Đã xảy ra lỗi. Vui lòng thử lại.",
+    "signOut": "Đăng xuất"
+  },
+  "common": {
+    "today": "Hôm nay",
+    "days": "ngày",
+    "dayStreak": "streak {count} ngày",
+    "user": "Người dùng",
+    "loading": "Đang tải..."
+  }
+}

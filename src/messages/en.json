@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "habits": "Habits",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Track your progress and stay consistent",
+    "activeHabits": "Active Habits",
+    "doneToday": "Done Today",
+    "onStreak": "On Streak",
+    "todaysRate": "Today's Rate",
+    "todaysHabits": "Today's Habits",
+    "viewGrid": "View Grid",
+    "flaggedAlert": "{count} habit(s) flagged today",
+    "flaggedAlertDesc": "Check the grid for details and notes"
+  },
+  "habits": {
+    "title": "Habits",
+    "subtitle": "Track your daily habits on the monthly grid",
+    "addHabit": "Add Habit",
+    "done": "Done",
+    "flagged": "Flagged",
+    "empty": "Empty",
+    "pending": "Pending",
+    "rightClickNote": "Right-click a cell to add a note",
+    "day": "Day",
+    "all": "All",
+    "status": "Status"
+  },
+  "form": {
+    "newHabit": "New Habit",
+    "editHabit": "Edit Habit",
+    "titleLabel": "Title",
+    "titlePlaceholder": "e.g. Meditation, Exercise...",
+    "titleRequired": "Title is required",
+    "noteLabel": "Note (optional)",
+    "notePlaceholder": "Any details about this habit...",
+    "colorLabel": "Color",
+    "iconLabel": "Icon",
+    "cancel": "Cancel",
+    "create": "Create Habit",
+    "save": "Save Changes"
+  },
+  "delete": {
+    "title": "Delete Habit",
+    "description": "Are you sure you want to delete \"{title}\"? This will archive the habit and preserve its history.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "note": {
+    "title": "Add Note",
+    "label": "Note",
+    "placeholder": "Why flagged? Any details...",
+    "cancel": "Cancel",
+    "save": "Save Note"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account and preferences",
+    "profile": "Profile",
+    "profileDesc": "Your account information",
+    "displayName": "Display Name",
+    "email": "Email",
+    "saveChanges": "Save Changes",
+    "notifications": "Notifications",
+    "notificationsDesc": "Configure reminders",
+    "dailyReminders": "Daily Reminders",
+    "dailyRemindersDesc": "Get reminded to complete your habits",
+    "streakAlerts": "Streak Alerts",
+    "streakAlertsDesc": "Get notified when a streak is about to break",
+    "appearance": "Appearance",
+    "appearanceDesc": "Customize the look and feel",
+    "compactMode": "Compact Mode",
+    "compactModeDesc": "Reduce spacing in the habit list",
+    "language": "Language",
+    "languageDesc": "Choose your preferred language",
+    "security": "Security",
+    "securityDesc": "Account security settings",
+    "changePassword": "Change Password",
+    "deleteAccount": "Delete Account"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "subtitle": "Track your habits, build streaks, achieve goals",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "At least 6 characters",
+    "displayName": "Display Name",
+    "displayNamePlaceholder": "Your name",
+    "orContinueWith": "or continue with",
+    "haveAccount": "Already have an account? Sign in",
+    "noAccount": "Don't have an account? Sign up",
+    "unknownError": "An error occurred. Please try again.",
+    "signOut": "Sign Out"
+  },
+  "common": {
+    "today": "Today",
+    "days": "days",
+    "dayStreak": "{count} day streak",
+    "user": "User",
+    "loading": "Loading..."
+  }
+}
